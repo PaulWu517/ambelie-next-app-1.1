@@ -115,7 +115,7 @@ export async function POST(request: NextRequest) {
           <!-- Header -->
           <div style="background-color: #333; padding: 40px 30px; text-align: center;">
             <div style="margin: 0; text-align: center;">
-              <img src="https://www.ambelie.com/assets/vi/Ambelie_whitelogo.png" alt="AMBELIE Logo" style="height: 35px; margin: 0 auto;" />
+              <img src="${(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ambeile.com').replace(/\/$/, '')}/assets/vi/Ambelie_whitelogo.png" alt="AMBELIE Logo" style="height: 35px; margin: 0 auto;" />
             </div>
           </div>
           
@@ -146,7 +146,7 @@ export async function POST(request: NextRequest) {
             <div style="margin-top: 30px; padding: 25px; background-color: #f8f8f8; border-radius: 8px;">
               <div style="margin-bottom: 20px;">
                 <div style="display: flex; align-items: center; margin-bottom: 15px;">
-                  <img src="https://www.ambelie.com/assets/vi/Ambelie_VI_Logos.png" alt="AMBELIE Logo" style="height: 40px; margin-right: 15px;" />
+                  <img src="${(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ambeile.com').replace(/\/$/, '')}/assets/vi/Ambelie_VI_Logos.png" alt="AMBELIE Logo" style="height: 40px; margin-right: 15px;" />
                 </div>
                 <p style="margin: 0 0 5px 0; font-size: 0.8rem; color: #666; font-family: 'Poppins', 'Arial', sans-serif;">NO.21 KANGPING ROAD</p>
                 <p style="margin: 0 0 5px 0; font-size: 0.8rem; color: #666; font-family: 'Poppins', 'Arial', sans-serif;">SHANGHAI</p>
@@ -167,7 +167,7 @@ export async function POST(request: NextRequest) {
     
     // 发送邮件
     const mailOptions = {
-      from: process.env.SMTP_USER || 'noreply@ambelie.com',
+      from: process.env.SMTP_USER || 'Info@ambeile.com',
       to: email,
       subject: '[Ambelie] Verification Code',
       html: emailContent,

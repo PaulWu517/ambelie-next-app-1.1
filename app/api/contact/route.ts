@@ -232,11 +232,11 @@ export async function POST(request: NextRequest) {
     `;
     
     // 发送邮件到指定邮箱
-    const fromEmail = process.env.SMTP_USER || 'noreply@ambelie.com';
+    const fromEmail = process.env.SMTP_USER || 'Info@ambeile.com';
     // 内部通知邮件
     const internalMailOptions = {
       from: fromEmail,
-      to: 'Info@ambelie.com', // Internal team's email address
+      to: process.env.INQUIRY_RECEIVER_EMAIL || 'Info@ambeile.com', // Internal team's email address
       subject: `Ambelie Contact Form - ${enquiryType} - ${name}`,
       html: emailContent,
       replyTo: email,
@@ -266,7 +266,7 @@ export async function POST(request: NextRequest) {
             <p><strong>AMBELIE</strong><br>
             Shanghai Showroom: No. 21, Kangping Road, Xuhui District<br>
             Hangzhou Showroom: No. 1788 Hongning Road, Xiaoshan District<br>
-            Email: Info@ambelie.com<br>
+            Email: Info@ambeile.com<br>
             Instagram: @ambelie_gallery</p>
           </div>
         </div>

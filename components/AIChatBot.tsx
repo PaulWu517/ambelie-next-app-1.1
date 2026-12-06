@@ -77,7 +77,7 @@ const AIChatBot: React.FC<AIChatBotProps> = ({ isOpen, onClose }) => {
     
     // 联系方式
     if (message.includes('联系') || message.includes('电话') || message.includes('地址')) {
-      return '您可以通过以下方式联系我们：\n• 客服热线：400-XXX-XXXX（工作日9:00-18:00）\n• 邮箱：service@ambelie.com\n• 微信客服：AMBELIE官方客服\n• 上海展厅：上海市XXX区XXX路XXX号\n• 杭州展厅：杭州市XXX区XXX路XXX号\n如需紧急帮助，我可以立即为您转接人工客服。';
+      return '您可以通过以下方式联系我们：\n• 客服热线：400-XXX-XXXX（工作日9:00-18:00）\n• 邮箱：Info@ambeile.com\n• 微信客服：AMBELIE官方客服\n• 上海展厅：上海市XXX区XXX路XXX号\n• 杭州展厅：杭州市XXX区XXX路XXX号\n如需紧急帮助，我可以立即为您转接人工客服。';
     }
     
     // 默认回复

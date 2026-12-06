@@ -34,7 +34,7 @@ const PrivacyPolicyPage = () => {
 
         <h2 className={styles.subtitle}>Contact Us</h2>
         <p>
-          If you have any questions about this Privacy Policy, please contact us at support@ambelie.com.
+          If you have any questions about this Privacy Policy, please contact us at Info@ambeile.com.
         </p>
       </div>
     </div>

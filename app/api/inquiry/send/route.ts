@@ -33,7 +33,8 @@ export async function POST(request: NextRequest) {
     const inquirySmtpPort = parseInt(process.env.INQUIRY_SMTP_PORT || '465');
     const inquirySmtpUser = process.env.INQUIRY_SMTP_USER;
     const inquirySmtpPassword = process.env.INQUIRY_SMTP_PASSWORD;
-    const inquiryReceiverEmail = process.env.INQUIRY_RECEIVER_EMAIL || 'info@ambelie.com';
+    const inquiryReceiverEmail = process.env.INQUIRY_RECEIVER_EMAIL || 'Info@ambeile.com';
+    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ambeile.com').replace(/\/$/, '');
 
     const defaultSmtpHost = process.env.SMTP_HOST || 'smtp.exmail.qq.com';
     const defaultSmtpPort = parseInt(process.env.SMTP_PORT || '465');
@@ -154,7 +155,7 @@ export async function POST(request: NextRequest) {
 
         <div style="margin-top: 30px; text-align: center; color: #999; font-size: 0.9em; border-top: 1px solid #ddd; padding-top: 20px;">
           <p>This email was automatically sent by the AMBELIE Inquiry System</p>
-          <p><strong>Website:</strong> <a href="https://www.ambelie.com/" style="color: #666;">ambelie.com</a></p>
+          <p><strong>Website:</strong> <a href="${siteUrl}/" style="color: #666;">ambeile.com</a></p>
           <p>For questions, please contact the system administrator</p>
         </div>
       </body>
@@ -201,7 +202,7 @@ export async function POST(request: NextRequest) {
         <div style="background-color: #333; color: white; padding: 30px; text-align: center; border-radius: 8px 8px 0 0;">
           <h1 style="margin: 0; font-size: 1.8rem; font-family: 'Solena-Regular', 'Times New Roman', 'Georgia', serif; font-weight: 400; color: #ffffff;">Thank You for Your Inquiry</h1>
           <div style="margin: 15px 0 0 0; text-align: center;">
-            <img src="https://www.ambelie.com/assets/vi/Ambelie_whitelogo.png" alt="AMBELIE Logo" style="height: 35px; margin: 0 auto;" />
+            <img src="${siteUrl}/assets/vi/Ambelie_whitelogo.png" alt="AMBELIE Logo" style="height: 35px; margin: 0 auto;" />
           </div>
         </div>
 
@@ -222,7 +223,7 @@ export async function POST(request: NextRequest) {
           <p style="color: #333;">In the meantime, feel free to browse our collection or contact us if you have any immediate questions.</p>
           
           <div style="text-align: center; margin: 30px 0;">
-            <a href="https://www.ambelie.com/" style="display: inline-block; background-color: #555; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; font-weight: 500; font-family: 'Poppins', 'Arial', sans-serif;">Visit Our Website</a>
+            <a href="${siteUrl}/" style="display: inline-block; background-color: #555; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; font-weight: 500; font-family: 'Poppins', 'Arial', sans-serif;">Visit Our Website</a>
           </div>
           
           <p style="margin-top: 30px; color: #333;">Best regards,<br><strong>AMBELIE</strong></p>
@@ -231,7 +232,7 @@ export async function POST(request: NextRequest) {
           <div style="margin-top: 30px; padding: 25px; background-color: #f8f8f8; border-radius: 8px;">
             <div style="margin-bottom: 20px;">
               <div style="display: flex; align-items: center; margin-bottom: 15px;">
-                <img src="https://www.ambelie.com/assets/vi/Ambelie_VI_Logos.png" alt="AMBELIE Logo" style="height: 40px; margin-right: 15px;" />
+                <img src="${siteUrl}/assets/vi/Ambelie_VI_Logos.png" alt="AMBELIE Logo" style="height: 40px; margin-right: 15px;" />
               </div>
               <p style="margin: 0 0 5px 0; font-size: 0.8rem; color: #666; font-family: 'Poppins', 'Arial', sans-serif;">NO.21 KANGPING ROAD</p>
               <p style="margin: 0 0 5px 0; font-size: 0.8rem; color: #666; font-family: 'Poppins', 'Arial', sans-serif;">SHANGHAI</p>

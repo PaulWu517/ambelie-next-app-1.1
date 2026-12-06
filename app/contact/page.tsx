@@ -68,14 +68,14 @@ export default function ContactPage() {
             <div className="location-item">
               <h3>Ambelie Shanghai</h3>
               <p className="address">No. 21, Kangping Road, Xuhui District</p>
-              <p className="email">Info@ambelie.com</p>
+              <p className="email">Info@ambeile.com</p>
               <p className="hours">Monday - Sunday: 10:00 - 20:00</p>
             </div>
             
             <div className="location-item">
               <h3>Ambelie Hangzhou</h3>
               <p className="address">No. 1788 Hongning Road, Xiaoshan District</p>
-              <p className="email">Info@ambelie.com</p>
+              <p className="email">Info@ambeile.com</p>
               <p className="hours">Monday - Sunday: 10:00 - 20:00</p>
             </div>
             

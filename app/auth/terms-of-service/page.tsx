@@ -35,7 +35,7 @@ const TermsOfServicePage = () => {
 
         <h2 className={styles.subtitle}>Contact Us</h2>
         <p>
-          If you have any questions about these Terms, please contact us at support@ambelie.com.
+          If you have any questions about these Terms, please contact us at Info@ambeile.com.
         </p>
       </div>
     </div>
