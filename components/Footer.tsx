@@ -79,7 +79,7 @@ export default function Footer() {
             <button type="submit">Subscribe</button>
           </form>
           <div className="footer-social">
-            <Link href="https://www.instagram.com/ambelie_gallery" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fab fa-instagram"></i></Link>
+            <Link href="https://www.instagram.com/ambeile_gallery/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fab fa-instagram"></i></Link>
             <Link href="https://www.xiaohongshu.com/user/profile/5ac6c62b4eacab09381921ec" target="_blank" rel="noopener noreferrer" aria-label="小红书" title="小红书官方账号">
               <Image src="/assets/vi/小红书-copy.png" alt="小红书" width={18} height={18} className="xiaohongshu-logo" />
             </Link>

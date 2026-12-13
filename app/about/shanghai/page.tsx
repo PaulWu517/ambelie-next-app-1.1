@@ -152,7 +152,10 @@ function ShanghaiShowroomContent() {
   const heroAddress = showroom?.address || 'No. 21, Kangping Road, Xuhui District';
   const heroHours = showroom?.hours || 'Opening Hours: 10:00-20:00';
 
-  const heroDescriptionHtml: string | null = showroom?.heroDescription || null;
+  const normalizeBrand = (txt?: string | null) =>
+    txt ? txt.replace(/AMBELIE/g, 'AMBEILE').replace(/Ambelie/g, 'Ambeile') : null;
+
+  const heroDescriptionHtml: string | null = normalizeBrand(showroom?.heroDescription);
 
   const spaces = useMemo(() => {
     if (showroom?.spaces?.length) {
@@ -160,9 +163,9 @@ function ShanghaiShowroomContent() {
         const imgs = extractMediaUrls(API_URL, s?.images);
         return {
           id: `${s?.title || 'space'}-${idx}`,
-          title: s?.title || '',
-          subtitle: s?.subtitle || '',
-          description: s?.description || '',
+          title: normalizeBrand(s?.title) || '',
+          subtitle: normalizeBrand(s?.subtitle) || '',
+          description: normalizeBrand(s?.description) || '',
           images: imgs,
         };
       });
@@ -171,7 +174,7 @@ function ShanghaiShowroomContent() {
     return fallbackSpaces;
   }, [API_URL, showroom, fallbackSpaces]);
 
-  const contactInfoHtml: string | null = showroom?.contactInfo || null;
+  const contactInfoHtml: string | null = normalizeBrand(showroom?.contactInfo);
 
   // ------------------ Animation: IntersectionObserver ------------------
   const animatedElementsRef = useRef<(HTMLDivElement | null)[]>([]);

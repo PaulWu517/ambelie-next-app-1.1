@@ -123,11 +123,14 @@ export default function AboutPage() {
     const spaces: any[] = Array.isArray(showroom?.spaces) ? showroom!.spaces : [];
     if (!spaces.length) return defaults;
 
+    const normalizeBrand = (txt?: string) =>
+      (txt || '').replace(/AMBELIE/g, 'AMBEILE').replace(/Ambelie/g, 'Ambeile');
+
     const mapped = spaces.map((raw, idx) => {
       const s = raw?.attributes ? { id: raw.id, ...raw.attributes } : raw;
-      const title = s?.title || defaults[idx]?.title || '';
-      const description = s?.description || '';
-      const subtitle = s?.subtitle || '';
+      const title = normalizeBrand(s?.title || defaults[idx]?.title || '');
+      const description = normalizeBrand(s?.description || '');
+      const subtitle = normalizeBrand(s?.subtitle || '');
       const imgs = extractMediaUrls(API_URL, s?.images);
       const image = imgs[0] || defaults[idx]?.image;
       return { title, subtitle, description, image } as AboutBlock;

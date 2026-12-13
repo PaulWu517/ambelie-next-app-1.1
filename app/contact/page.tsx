@@ -82,7 +82,7 @@ export default function ContactPage() {
             <div className="social-links">
               <h3>Follow Us</h3>
               <div className="social-icons">
-                <a href="https://www.instagram.com/ambelie_gallery" target="_blank" rel="noopener noreferrer"><i className="fab fa-instagram"></i></a>
+                <a href="https://www.instagram.com/ambeile_gallery/" target="_blank" rel="noopener noreferrer"><i className="fab fa-instagram"></i></a>
                 <WeChatIcon />
                 <a href="https://www.xiaohongshu.com/user/profile/5ac6c62b4eacab09381921ec" target="_blank" rel="noopener noreferrer" aria-label="小红书" title="小红书官方账号">
                   <Image src="/assets/vi/xiaohongshuicon-01.png" alt="小红书" width={18} height={18} className="xiaohongshu-logo-white" />

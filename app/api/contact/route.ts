@@ -267,7 +267,7 @@ export async function POST(request: NextRequest) {
             Shanghai Showroom: No. 21, Kangping Road, Xuhui District<br>
             Hangzhou Showroom: No. 1788 Hongning Road, Xiaoshan District<br>
             Email: Info@ambeile.com<br>
-            Instagram: @ambelie_gallery</p>
+            Instagram: @ambeile_gallery</p>
           </div>
         </div>
       `,
