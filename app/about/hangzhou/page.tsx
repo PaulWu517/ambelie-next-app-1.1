@@ -240,7 +240,7 @@ function HangzhouShowroomContent() {
         <div className={styles.heroImageContainer}>
           <Image
             src={heroImageUrl}
-            alt="AMBELIE Hangzhou Showroom"
+            alt="AMBEILE Hangzhou Showroom"
             width={1200}
             height={800}
             style={{ objectFit: 'cover' }}
@@ -249,7 +249,7 @@ function HangzhouShowroomContent() {
           />
           <div className={styles.heroOverlay}>
             <div className={styles.heroContent}>
-              <h1 className={styles.heroTitle}>AMBELIE HANGZHOU</h1>
+              <h1 className={styles.heroTitle}>AMBEILE HANGZHOU</h1>
               <div className={styles.heroInfo}>
                 <p className={styles.address}>{heroAddress}</p>
                 <p className={styles.hours}>{heroHours}</p>
@@ -267,7 +267,7 @@ function HangzhouShowroomContent() {
           ) : (
             <div className={styles.descriptionContent}>
               <p>
-                Unlike the standalone three-story old villas on Shanghai's Kangping Road, which are imbued with a strong Haipai (Shanghai-style) charm, AMBELIE Hangzhou showroom was co-designed by its founder, allowing for the realization of more creative inspirations.
+                Unlike the standalone three-story old villas on Shanghai's Kangping Road, which are imbued with a strong Haipai (Shanghai-style) charm, AMBEILE Hangzhou showroom was co-designed by its founder, allowing for the realization of more creative inspirations.
               </p>
               <p>
                 The plaster ceiling, molded and carved from an artist's drawing, the hybrid Roman columns, and the Turkish white sand fireplace are all enveloped in a pure misty white. This represents both an attempt to embrace a purer French style and a journey of "dream-weaving."

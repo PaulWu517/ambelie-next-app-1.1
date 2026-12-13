@@ -21,13 +21,13 @@ export default function Footer() {
       <div className="footer-divider"></div>
       <div className="footer-container">
         <div className="footer-left">
-          <div className="footer-brand">AMBELIE</div>
+          <div className="footer-brand">AMBEILE</div>
           <div className="footer-address">
             <p>Shanghai: No. 21, Kangping Road, Xuhui District</p>
             <p>Hangzhou: No. 1788 Hongning Road, Xiaoshan District</p>
             <p>Email: Info@ambeile.com</p>
           </div>
-          <div className="footer-copyright">© 2024, AMBELIE. ALL RIGHTS RESERVED</div>
+          <div className="footer-copyright">© 2024, AMBEILE. ALL RIGHTS RESERVED</div>
           <div className="footer-terms">
             {/* 假设 terms 和 privacy 页面路径 */}
             <Link href="/terms">TERMS</Link> & <Link href="/privacy">PRIVACY</Link>

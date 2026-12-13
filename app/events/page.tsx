@@ -4,8 +4,8 @@ import ScrollAnimations from '../../components/ScrollAnimations';
 
 // 元数据定义
 export const metadata = {
-  title: "Events | Ambelie",
-  description: "Stay updated on upcoming and past events at Ambelie, including design salons, craftsman series, and exclusive showcases.",
+  title: "Events | Ambeile",
+  description: "Stay updated on upcoming and past events at Ambeile, including design salons, craftsman series, and exclusive showcases.",
 };
 
 export default function EventsPage() {

@@ -108,8 +108,8 @@ function getIntroductionText(pressItem: PressItem): string {
 
 // 元数据定义
 export const metadata = {
-  title: "Press | Ambelie",
-  description: "Stay updated with Ambelie's latest news, press releases, and media coverage featuring our brand and collections.",
+  title: "Press | Ambeile",
+  description: "Stay updated with Ambeile's latest news, press releases, and media coverage featuring our brand and collections.",
 };
 
 export default async function PressPage() {

@@ -2,8 +2,8 @@ import LoginForm from './LoginForm';
 import styles from './login.module.css';
 
 export const metadata = {
-  title: "Sign In | Ambelie",
-  description: "Sign in to your Ambelie account for a personalized art shopping experience",
+  title: "Sign In | Ambeile",
+  description: "Sign in to your Ambeile account for a personalized art shopping experience",
 };
 
 export default function LoginPage() {

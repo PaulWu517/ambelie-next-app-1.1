@@ -56,7 +56,7 @@ const AIChatButton: React.FC = () => {
         {!isChatOpen && hasNewMessage && (
           <div className={styles.welcomeBubble}>
           <div className={styles.bubbleContent}>
-            <p>👋 Hello! I'm AMBELIE AI Assistant</p>
+            <p>👋 Hello! I'm AMBEILE AI Assistant</p>
             <p>How can I help you?</p>
           </div>
             <button 

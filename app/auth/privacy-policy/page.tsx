@@ -9,7 +9,7 @@ const PrivacyPolicyPage = () => {
 
         <h2 className={styles.subtitle}>Introduction</h2>
         <p>
-          Welcome to Ambelie. We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website.
+          Welcome to Ambeile. We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website.
         </p>
 
         <h2 className={styles.subtitle}>Information We Collect</h2>

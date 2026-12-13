@@ -528,8 +528,8 @@ export default function Header() {
   const aboutLinks = [
     { name: 'OUR STORY', href: '/about' },
     { name: 'CONTACT', href: '/contact' },
-    { name: 'AMBELIE SHANGHAI', href: '/about/shanghai' },
-    { name: 'AMBELIE HANGZHOU', href: '/about/hangzhou' },
+    { name: 'AMBEILE SHANGHAI', href: '/about/shanghai' },
+    { name: 'AMBEILE HANGZHOU', href: '/about/hangzhou' },
   ];
 
   return (
@@ -581,7 +581,7 @@ export default function Header() {
             <Image 
               className={logoImageClassName} 
               src="/assets/vi/Ambelie_VI_Logos.png" 
-              alt="Ambelie Logo" 
+              alt="Ambeile Logo" 
               width={150} 
               height={40} 
               style={{maxHeight: '40px', width: 'auto'}} 
@@ -904,7 +904,7 @@ export default function Header() {
               <div className={styles.mobileLogo}>
                 <Image 
                   src="/assets/vi/Ambelie_VI_Logos.png" 
-                  alt="Ambelie Logo" 
+                  alt="Ambeile Logo" 
                   width={120} 
                   height={32} 
                   priority 
@@ -1093,8 +1093,8 @@ export default function Header() {
                     <ul className={styles.mobileSubmenu}>
                       <li><Link href="/about" onClick={closeMobileMenu}>OUR STORY</Link></li>
                       <li><Link href="/contact" onClick={closeMobileMenu}>CONTACT</Link></li>
-                      <li><Link href="/about/shanghai" onClick={closeMobileMenu}>AMBELIE SHANGHAI</Link></li>
-                      <li><Link href="/about/hangzhou" onClick={closeMobileMenu}>AMBELIE HANGZHOU</Link></li>
+                      <li><Link href="/about/shanghai" onClick={closeMobileMenu}>AMBEILE SHANGHAI</Link></li>
+                      <li><Link href="/about/hangzhou" onClick={closeMobileMenu}>AMBEILE HANGZHOU</Link></li>
                     </ul>
                   )}
                 </li>

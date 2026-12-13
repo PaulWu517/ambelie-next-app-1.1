@@ -237,7 +237,7 @@ export async function POST(request: NextRequest) {
     const internalMailOptions = {
       from: fromEmail,
       to: process.env.INQUIRY_RECEIVER_EMAIL || 'Info@ambeile.com', // Internal team's email address
-      subject: `Ambelie Contact Form - ${enquiryType} - ${name}`,
+      subject: `Ambeile Contact Form - ${enquiryType} - ${name}`,
       html: emailContent,
       replyTo: email,
     };
@@ -246,7 +246,7 @@ export async function POST(request: NextRequest) {
     const customerConfirmationEmail = {
       from: fromEmail,
       to: email, // Customer's email address
-      subject: 'Thank you for contacting Ambelie',
+      subject: 'Thank you for contacting Ambeile',
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; color: #333;">
           <p>Dear ${name},</p>
@@ -258,12 +258,12 @@ export async function POST(request: NextRequest) {
           <p>In the meantime, please feel free to browse our latest collections or follow us on Instagram for more inspiration.</p>
           
           <p>Warm regards,<br>
-          <strong>AMBELIE</strong></p>
+          <strong>AMBEILE</strong></p>
           
           <hr style="border: none; border-top: 1px solid #eee; margin: 30px 0;">
           
           <div style="font-size: 12px; color: #666; line-height: 1.5;">
-            <p><strong>AMBELIE</strong><br>
+            <p><strong>AMBEILE</strong><br>
             Shanghai Showroom: No. 21, Kangping Road, Xuhui District<br>
             Hangzhou Showroom: No. 1788 Hongning Road, Xiaoshan District<br>
             Email: Info@ambeile.com<br>

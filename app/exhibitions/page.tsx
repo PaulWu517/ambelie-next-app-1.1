@@ -84,8 +84,8 @@ function formatDateDisplay(exhibition: Exhibition): string {
 
 // 元数据定义
 export const metadata = {
-  title: "Exhibitions | Ambelie",
-  description: "Explore current and past exhibitions at Ambelie. Discover unique collections of art, antiques, and design.",
+  title: "Exhibitions | Ambeile",
+  description: "Explore current and past exhibitions at Ambeile. Discover unique collections of art, antiques, and design.",
 };
 
 export default async function ExhibitionsPage() {

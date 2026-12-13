@@ -108,8 +108,8 @@ async function getHomepageProject(): Promise<HomepageProject | null> {
 
 // 元数据定义
 export const metadata = {
-  title: "Ambelie | Fusion of Art, Design, and Timeless Antiques",
-  description: "Discover Ambelie's unique collection of antique furniture, modern designs, and fashion, blending Eastern aesthetics with Western craftsmanship. Experience the art of living.",
+  title: "Ambeile | Fusion of Art, Design, and Timeless Antiques",
+  description: "Discover Ambeile's unique collection of antique furniture, modern designs, and fashion, blending Eastern aesthetics with Western craftsmanship. Experience the art of living.",
 };
 
 export default async function HomePage() {
@@ -129,7 +129,7 @@ export default async function HomePage() {
         <div className="video-overlay">
           <div className="video-content">
             <div className="seal-logo">
-              <Image src="/assets/images/seal_logo.png" alt="Ambelie Seal Logo" width={120} height={120} style={{opacity: 0.8, height: 'auto'}} />
+              <Image src="/assets/images/seal_logo.png" alt="Ambeile Seal Logo" width={120} height={120} style={{opacity: 0.8, height: 'auto'}} />
             </div>
             <p className="video-description">Beauty is what remains after time has washed<br/>everything else away.</p>
             {/* <Link href="/exhibitions" className="video-button">Learn More</Link> */}
@@ -344,15 +344,15 @@ export default async function HomePage() {
           <div className="exhibitions-row first-row">
               <div className="exhibition-main-image animate-on-scroll">
                   <div className="exhibition-image-container">
-                      <Image src="/assets/images/Shanghai-Store.jpg" alt="AMBELIE Gallery Shanghai Store Front" width={800} height={533} style={{objectFit: 'cover'}}/>
+                      <Image src="/assets/images/Shanghai-Store.jpg" alt="AMBEILE Gallery Shanghai Store Front" width={800} height={533} style={{objectFit: 'cover'}}/>
                   </div>
               </div>
               <div className="exhibition-content animate-on-scroll delay-200">
                   <div className="exhibition-text">
-                      <h2 className="exhibition-title animate-on-scroll delay-300">AMBELIE SHANGHAI</h2>
+                      <h2 className="exhibition-title animate-on-scroll delay-300">AMBEILE SHANGHAI</h2>
                       <p className="store-address animate-on-scroll delay-400">No. 21 Kangping Road, Xuhui District, Shanghai</p>
                       <p className="exhibition-date animate-on-scroll delay-500">Opening Hours: 10:00 - 20:00</p>
-                      <p className="exhibition-description animate-on-scroll delay-600">AMBELIE has returned to Shanghai, nestled in a serene garden villa at Kangping Road. Our treasured collection has found its roots in this three-story garden house built in 1945, surrounded by swaying shadows and lush greenery.</p>
+                      <p className="exhibition-description animate-on-scroll delay-600">AMBEILE has returned to Shanghai, nestled in a serene garden villa at Kangping Road. Our treasured collection has found its roots in this three-story garden house built in 1945, surrounded by swaying shadows and lush greenery.</p>
                       <Link href="/about/shanghai" className="view-more-link animate-on-scroll delay-700">View More</Link>
                   </div>
               </div>
@@ -362,12 +362,12 @@ export default async function HomePage() {
           <div className="exhibitions-row second-row">
               <div className="exhibition-main-image animate-on-scroll">
                   <div className="exhibition-image-container">
-                      <Image src="/assets/images/Hangzhou-Store.jpg" alt="AMBELIE Gallery Hangzhou Store Interior" width={800} height={533} style={{objectFit: 'cover'}}/>
+                      <Image src="/assets/images/Hangzhou-Store.jpg" alt="AMBEILE Gallery Hangzhou Store Interior" width={800} height={533} style={{objectFit: 'cover'}}/>
                   </div>
               </div>
               <div className="exhibition-content animate-on-scroll delay-200">
                   <div className="exhibition-text">
-                      <h2 className="exhibition-title animate-on-scroll delay-300">AMBELIE HANGZHOU</h2>
+                      <h2 className="exhibition-title animate-on-scroll delay-300">AMBEILE HANGZHOU</h2>
                       <p className="store-address animate-on-scroll delay-400">By Appointment</p>
                       <p className="exhibition-date animate-on-scroll delay-500">Opening Hours: 10:00 - 20:00</p>
                       <p className="exhibition-description animate-on-scroll delay-600">We've brought treasures from around the world to our Hangzhou space. This street once sheltered the renowned artist Mei Lanfang and was home to "Huang Garden." The refined aesthetic exists quietly here, immersed in a sense of history and culture.</p>
@@ -382,10 +382,10 @@ export default async function HomePage() {
         <div className="about-us-inner">
           <h2 className="section-heading about-us-title animate-on-scroll delay-100">ABOUT US</h2>
           <div className="about-us-content">
-            <p className="animate-on-scroll delay-200">AMBELIE brings beauty across time, place, culture, and lifestyle. Timeless mid-century pieces from different cultures come together to form a living space defined by understated elegance.</p>
+            <p className="animate-on-scroll delay-200">AMBEILE brings beauty across time, place, culture, and lifestyle. Timeless mid-century pieces from different cultures come together to form a living space defined by understated elegance.</p>
             <p className="animate-on-scroll delay-300">Artifacts from diverse civilizations, creations of great masters, harmoniously coexist within the same room, evoking a subtle sense of resonance and connection across eras.</p>
             <div className="about-logo animate-on-scroll delay-400">
-              <Image src="/assets/vi/Ambelie_about_Logos.png" alt="Ambelie Logo Detailed" width={260} height={75} style={{width: '260px', height: 'auto'}}/>
+              <Image src="/assets/vi/Ambelie_about_Logos.png" alt="Ambeile Logo Detailed" width={260} height={75} style={{width: '260px', height: 'auto'}}/>
             </div>
           </div>
         </div>

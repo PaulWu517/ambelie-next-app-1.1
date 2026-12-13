@@ -86,7 +86,7 @@ export default function AboutPage() {
       {
         title: 'Our Global Journey',
         paragraphs: [
-          'AMBELIE is like a dreamscape that traverses time and space, crafting a fantastical world devoted to spatial aesthetics. We begin our journey in Asia, as pilgrims of art, traveling through the artistic sanctuaries of Europe and the cultural treasures of the Middle East. We gather timeless aesthetic treasures to weave an artistic, poetic space with historical resonance.',
+          'AMBEILE is like a dreamscape that traverses time and space, crafting a fantastical world devoted to spatial aesthetics. We begin our journey in Asia, as pilgrims of art, traveling through the artistic sanctuaries of Europe and the cultural treasures of the Middle East. We gather timeless aesthetic treasures to weave an artistic, poetic space with historical resonance.',
           'These masterpieces, hailing from diverse cultural backgrounds yet unified by their classic and enduring nature, come together to form a living space with an inherent aesthetic harmony—these scattered pearls from various civilizations, crafted by different masters, blend seamlessly, creating a subtle resonance and connection, and together they tell a shared philosophy of life.',
         ],
         image: '/assets/about_images/about_images-1.jpg',
@@ -95,14 +95,14 @@ export default function AboutPage() {
         title: 'Our Collection',
         paragraphs: [
           'Here, each embroidered screen is akin to an elegant poem, and every piece of embroidery resembles a canvas painted by time, imbued with the fluidity and charm of Asian craftsmanship, gently whispering tales of stories and legends.',
-          "The deep elegance of Europe, the minimalist innovation of North America, and the enigmatic allure of the Middle East breathe a broader artistic vision into AMBELIE's space in Shanghai, where the subtle harmony and resonance between diverse cultures flow seamlessly. To look at a chair, a stone table, or any other object is to behold a sculpture, a chronicle, or a living plant.",
+          "The deep elegance of Europe, the minimalist innovation of North America, and the enigmatic allure of the Middle East breathe a broader artistic vision into AMBEILE's space in Shanghai, where the subtle harmony and resonance between diverse cultures flow seamlessly. To look at a chair, a stone table, or any other object is to behold a sculpture, a chronicle, or a living plant.",
         ],
         image: '/assets/about_images/about_images-2.jpg',
       },
       {
         title: 'Our Mission',
         paragraphs: [
-          "AMBELIE brings together artworks, furniture, fashion, and interior design. We hold the belief that the true value of art's beauty is best revealed through its use, and that beauty enriched with time becomes more enduring.",
+          "AMBEILE brings together artworks, furniture, fashion, and interior design. We hold the belief that the true value of art's beauty is best revealed through its use, and that beauty enriched with time becomes more enduring.",
           'Our mission is to bring these elements into the present, breathe new life into them, and shape our "self" within the material world we inhabit.',
         ],
         image: '/assets/about_images/about_images-3.jpg',
@@ -147,7 +147,7 @@ export default function AboutPage() {
           <div className="about-hero-image">
             <Image
               src={heroImageUrl}
-              alt="Ambelie About Hero"
+              alt="Ambeile About Hero"
               fill={true}
               style={{ objectFit: 'cover', objectPosition: 'center' }}
               priority
@@ -156,7 +156,7 @@ export default function AboutPage() {
           </div>
           <div className="about-hero-overlay">
             <div className="about-hero-content">
-              <h1 className="about-hero-title animate-on-scroll">About Ambelie</h1>
+              <h1 className="about-hero-title animate-on-scroll">About Ambeile</h1>
               <p className="about-hero-subtitle animate-on-scroll delay-200">Beauty is what remains after time has washed away.</p>
             </div>
           </div>

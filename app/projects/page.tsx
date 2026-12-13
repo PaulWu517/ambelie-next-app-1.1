@@ -111,8 +111,8 @@ function getIntroductionText(project: Project): string {
 
 // 元数据定义
 export const metadata = {
-  title: "Projects | Ambelie",
-  description: "Discover Ambelie's featured design projects, collaborations, and interior design showcases featuring our curated collections.",
+  title: "Projects | Ambeile",
+  description: "Discover Ambeile's featured design projects, collaborations, and interior design showcases featuring our curated collections.",
 };
 
 export default async function ProjectsPage() {

@@ -96,7 +96,7 @@ export async function POST(request: NextRequest) {
       <html>
       <head>
         <meta charset="utf-8">
-        <title>New Product Inquiry - AMBELIE</title>
+        <title>New Product Inquiry - AMBEILE</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
@@ -104,7 +104,7 @@ export async function POST(request: NextRequest) {
       <body style="font-family: 'Solena-Regular', 'Poppins', 'Arial', sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px;">
         <div style="background-color: #333; color: white; padding: 30px; text-align: center; border-radius: 8px 8px 0 0;">
           <h1 style="margin: 0; font-size: 2rem; font-family: 'Solena-Regular', 'Times New Roman', 'Georgia', serif; font-weight: 400;">🔍 New Product Inquiry</h1>
-          <p style="margin: 10px 0 0 0; font-size: 1.1rem; font-family: 'Poppins', 'Arial', sans-serif; font-weight: 300;">AMBELIE Inquiry System</p>
+          <p style="margin: 10px 0 0 0; font-size: 1.1rem; font-family: 'Poppins', 'Arial', sans-serif; font-weight: 300;">AMBEILE Inquiry System</p>
         </div>
 
         <div style="background-color: #fff; padding: 25px; border: 1px solid #ddd; border-radius: 0 0 8px 8px; margin-bottom: 25px;">
@@ -154,7 +154,7 @@ export async function POST(request: NextRequest) {
         </div>
 
         <div style="margin-top: 30px; text-align: center; color: #999; font-size: 0.9em; border-top: 1px solid #ddd; padding-top: 20px;">
-          <p>This email was automatically sent by the AMBELIE Inquiry System</p>
+          <p>This email was automatically sent by the AMBEILE Inquiry System</p>
           <p><strong>Website:</strong> <a href="${siteUrl}/" style="color: #666;">ambeile.com</a></p>
           <p>For questions, please contact the system administrator</p>
         </div>
@@ -178,7 +178,7 @@ export async function POST(request: NextRequest) {
     });
     
     const mailOptions = {
-      from: `"AMBELIE Inquiry System" <${inquirySmtpUser}>`,
+      from: `"AMBEILE Inquiry System" <${inquirySmtpUser}>`,
       to: companyEmail,
       subject: `🔍 New Inquiry: Product Inquiry - ${customerInfo.firstName} ${customerInfo.lastName || ''}`,
       html: emailHtml,
@@ -193,7 +193,7 @@ export async function POST(request: NextRequest) {
       <html>
       <head>
         <meta charset="utf-8">
-        <title>Thank You for Your Inquiry - AMBELIE</title>
+        <title>Thank You for Your Inquiry - AMBEILE</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
@@ -202,7 +202,7 @@ export async function POST(request: NextRequest) {
         <div style="background-color: #333; color: white; padding: 30px; text-align: center; border-radius: 8px 8px 0 0;">
           <h1 style="margin: 0; font-size: 1.8rem; font-family: 'Solena-Regular', 'Times New Roman', 'Georgia', serif; font-weight: 400; color: #ffffff;">Thank You for Your Inquiry</h1>
           <div style="margin: 15px 0 0 0; text-align: center;">
-            <img src="${siteUrl}/assets/vi/Ambelie_whitelogo.png" alt="AMBELIE Logo" style="height: 35px; margin: 0 auto;" />
+            <img src="${siteUrl}/assets/vi/Ambelie_whitelogo.png" alt="AMBEILE Logo" style="height: 35px; margin: 0 auto;" />
           </div>
         </div>
 
@@ -226,23 +226,23 @@ export async function POST(request: NextRequest) {
             <a href="${siteUrl}/" style="display: inline-block; background-color: #555; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; font-weight: 500; font-family: 'Poppins', 'Arial', sans-serif;">Visit Our Website</a>
           </div>
           
-          <p style="margin-top: 30px; color: #333;">Best regards,<br><strong>AMBELIE</strong></p>
+          <p style="margin-top: 30px; color: #333;">Best regards,<br><strong>AMBEILE</strong></p>
           
           <!-- Email Signature -->
           <div style="margin-top: 30px; padding: 25px; background-color: #f8f8f8; border-radius: 8px;">
             <div style="margin-bottom: 20px;">
               <div style="display: flex; align-items: center; margin-bottom: 15px;">
-                <img src="${siteUrl}/assets/vi/Ambelie_VI_Logos.png" alt="AMBELIE Logo" style="height: 40px; margin-right: 15px;" />
+                <img src="${siteUrl}/assets/vi/Ambelie_VI_Logos.png" alt="AMBEILE Logo" style="height: 40px; margin-right: 15px;" />
               </div>
               <p style="margin: 0 0 5px 0; font-size: 0.8rem; color: #666; font-family: 'Poppins', 'Arial', sans-serif;">NO.21 KANGPING ROAD</p>
               <p style="margin: 0 0 5px 0; font-size: 0.8rem; color: #666; font-family: 'Poppins', 'Arial', sans-serif;">SHANGHAI</p>
               <p style="margin: 0; font-size: 0.8rem; color: #666; font-family: 'Poppins', 'Arial', sans-serif;">
-                <a href="https://www.instagram.com/ambelie_gallery" style="color: #666; text-decoration: underline; font-weight: 500;">@AMBELIE</a>
+                <a href="https://www.instagram.com/ambelie_gallery" style="color: #666; text-decoration: underline; font-weight: 500;">@AMBEILE</a>
               </p>
             </div>
             <div style="border-top: 1px solid #ddd; padding-top: 15px; text-align: center;">
               <p style="margin: 0; font-size: 0.85rem; color: #999; font-family: 'Poppins', 'Arial', sans-serif;">This is an automated confirmation email. Please do not reply to this message.</p>
-              <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: #999; font-family: 'Poppins', 'Arial', sans-serif;">© 2024 AMBELIE. All rights reserved.</p>
+              <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: #999; font-family: 'Poppins', 'Arial', sans-serif;">© 2024 AMBEILE. All rights reserved.</p>
             </div>
           </div>
         </div>
@@ -251,9 +251,9 @@ export async function POST(request: NextRequest) {
     `;
 
     const customerMailOptions = {
-      from: `"AMBELIE" <${defaultSmtpUser}>`,
+      from: `"AMBEILE" <${defaultSmtpUser}>`,
       to: customerInfo.email,
-      subject: 'Thank You for Your Inquiry - AMBELIE',
+      subject: 'Thank You for Your Inquiry - AMBEILE',
       html: customerEmailHtml,
     };
 

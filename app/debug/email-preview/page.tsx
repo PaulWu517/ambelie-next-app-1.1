@@ -17,13 +17,13 @@ const EmailPreviewPage = () => {
     <head>
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Ambelie Verification Code</title>
+      <title>Ambeile Verification Code</title>
     </head>
     <body style="margin: 0; padding: 0; font-family: 'Helvetica Neue', Arial, sans-serif; background-color: #ffffff;">
       <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff;">
         <!-- Header -->
         <div style="background-color: #231815; padding: 40px 30px; text-align: center;">
-          <h1 style="color: #ffffff; font-size: 28px; font-weight: 300; margin: 0; letter-spacing: 2px;">AMBELIE</h1>
+          <h1 style="color: #ffffff; font-size: 28px; font-weight: 300; margin: 0; letter-spacing: 2px;">AMBEILE</h1>
         </div>
         
         <!-- Content -->
@@ -31,7 +31,7 @@ const EmailPreviewPage = () => {
           <p style="color: #231815; font-size: 16px; line-height: 1.6; margin: 0 0 30px 0;">Hello,</p>
           
           <p style="color: #231815; font-size: 16px; line-height: 1.6; margin: 0 0 40px 0;">
-            You are logging into your Ambelie account. Please use the following verification code to complete the verification:
+            You are logging into your Ambeile account. Please use the following verification code to complete the verification:
           </p>
           
           <!-- Verification Code -->
@@ -53,8 +53,8 @@ const EmailPreviewPage = () => {
         <!-- Footer -->
         <div style="background-color: #f8f8f8; padding: 30px; text-align: center; border-top: 1px solid #e0e0e0;">
           <p style="color: #999999; font-size: 12px; margin: 0; line-height: 1.5;">
-            This email is automatically sent by Ambelie system, please do not reply<br>
-            <span style="color: #7E7A20;">AMBELIE</span> | Curated Art & Antiques
+            This email is automatically sent by Ambeile system, please do not reply<br>
+            <span style="color: #7E7A20;">AMBEILE</span> | Curated Art & Antiques
           </p>
         </div>
       </div>

@@ -352,7 +352,7 @@ const SlugTryOnPage: React.FC = () => {
       const file = new File([blob], 'tryon-result.png', { type: blob.type || 'image/png' });
       const navAny = navigator as any;
       if (navAny.canShare?.({ files: [file] })) {
-        await navAny.share({ files: [file], title: 'Ambelie Try-On Result' });
+        await navAny.share({ files: [file], title: 'Ambeile Try-On Result' });
         return;
       }
       if (navAny.clipboard?.write) {

@@ -80,7 +80,7 @@ export const generateProductPDF = async (
       pdf.rect(0, 0, pageWidth, pageHeight, 'F');
       pdf.setFontSize(24);
       pdf.setTextColor(0, 0, 0);
-      pdf.text('AMBELIE', pageWidth / 2, pageHeight / 2, { align: 'center' });
+      pdf.text('AMBEILE', pageWidth / 2, pageHeight / 2, { align: 'center' });
     }
 
     // --- PAGE 2: Product Info ---
@@ -111,7 +111,7 @@ export const generateProductPDF = async (
     tempDiv.style.fontFamily = '"Solena", serif'; // 品牌衬线体
     tempDiv.style.color = '#333333';
     
-    // Add Ambelie logo text at bottom
+    // Add Ambeile logo text at bottom
     const logoDiv = document.createElement('div');
     logoDiv.style.position = 'absolute';
     logoDiv.style.bottom = '40px';
@@ -122,7 +122,7 @@ export const generateProductPDF = async (
     logoDiv.style.letterSpacing = '8px';
     logoDiv.style.color = '#B89B6A'; // Gold-ish color from screenshot
     logoDiv.style.fontFamily = '"Solena", serif'; // 明确指定品牌衬线体
-    logoDiv.innerText = 'AMBELIE';
+    logoDiv.innerText = 'AMBEILE';
     tempDiv.appendChild(logoDiv);
 
     // Title

@@ -105,7 +105,7 @@ export async function POST(request: NextRequest) {
       <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Ambelie Verification Code</title>
+        <title>Ambeile Verification Code</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
@@ -115,7 +115,7 @@ export async function POST(request: NextRequest) {
           <!-- Header -->
           <div style="background-color: #333; padding: 40px 30px; text-align: center;">
             <div style="margin: 0; text-align: center;">
-              <img src="${(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ambeile.com').replace(/\/$/, '')}/assets/vi/Ambelie_whitelogo.png" alt="AMBELIE Logo" style="height: 35px; margin: 0 auto;" />
+              <img src="${(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ambeile.com').replace(/\/$/, '')}/assets/vi/Ambelie_whitelogo.png" alt="AMBEILE Logo" style="height: 35px; margin: 0 auto;" />
             </div>
           </div>
           
@@ -124,7 +124,7 @@ export async function POST(request: NextRequest) {
             <p style="color: #333; font-size: 16px; line-height: 1.6; margin: 0 0 30px 0; font-family: 'Poppins', 'Arial', sans-serif;">Hello,</p>
             
             <p style="color: #333; font-size: 16px; line-height: 1.6; margin: 0 0 40px 0; font-family: 'Poppins', 'Arial', sans-serif;">
-              You are logging into your Ambelie account. Please use the following verification code to complete the verification:
+              You are logging into your Ambeile account. Please use the following verification code to complete the verification:
             </p>
             
             <!-- Verification Code -->
@@ -146,17 +146,17 @@ export async function POST(request: NextRequest) {
             <div style="margin-top: 30px; padding: 25px; background-color: #f8f8f8; border-radius: 8px;">
               <div style="margin-bottom: 20px;">
                 <div style="display: flex; align-items: center; margin-bottom: 15px;">
-                  <img src="${(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ambeile.com').replace(/\/$/, '')}/assets/vi/Ambelie_VI_Logos.png" alt="AMBELIE Logo" style="height: 40px; margin-right: 15px;" />
+                  <img src="${(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.ambeile.com').replace(/\/$/, '')}/assets/vi/Ambelie_VI_Logos.png" alt="AMBEILE Logo" style="height: 40px; margin-right: 15px;" />
                 </div>
                 <p style="margin: 0 0 5px 0; font-size: 0.8rem; color: #666; font-family: 'Poppins', 'Arial', sans-serif;">NO.21 KANGPING ROAD</p>
                 <p style="margin: 0 0 5px 0; font-size: 0.8rem; color: #666; font-family: 'Poppins', 'Arial', sans-serif;">SHANGHAI</p>
                 <p style="margin: 0; font-size: 0.8rem; color: #666; font-family: 'Poppins', 'Arial', sans-serif;">
-                  <a href="https://www.instagram.com/ambelie_gallery" style="color: #666; text-decoration: underline; font-weight: 500;">@AMBELIE</a>
+                  <a href="https://www.instagram.com/ambelie_gallery" style="color: #666; text-decoration: underline; font-weight: 500;">@AMBEILE</a>
                 </p>
               </div>
               <div style="border-top: 1px solid #ddd; padding-top: 15px; text-align: center;">
                 <p style="margin: 0; font-size: 0.85rem; color: #999; font-family: 'Poppins', 'Arial', sans-serif;">This is an automated confirmation email. Please do not reply to this message.</p>
-                <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: #999; font-family: 'Poppins', 'Arial', sans-serif;">© 2024 AMBELIE. All rights reserved.</p>
+                <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: #999; font-family: 'Poppins', 'Arial', sans-serif;">© 2024 AMBEILE. All rights reserved.</p>
               </div>
             </div>
           </div>
@@ -169,7 +169,7 @@ export async function POST(request: NextRequest) {
     const mailOptions = {
       from: process.env.SMTP_USER || 'Info@ambeile.com',
       to: email,
-      subject: '[Ambelie] Verification Code',
+      subject: '[Ambeile] Verification Code',
       html: emailContent,
     };
     

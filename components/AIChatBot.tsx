@@ -19,7 +19,7 @@ const AIChatBot: React.FC<AIChatBotProps> = ({ isOpen, onClose }) => {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: '1',
-      text: 'Hello! I am the AMBELIE AI customer service assistant, and I am happy to serve you. I can help you with product information, purchasing process, delivery services and other questions. How can I help you?',
+      text: 'Hello! I am the AMBEILE AI customer service assistant, and I am happy to serve you. I can help you with product information, purchasing process, delivery services and other questions. How can I help you?',
       isBot: true,
       timestamp: new Date()
     }
@@ -42,7 +42,7 @@ const AIChatBot: React.FC<AIChatBotProps> = ({ isOpen, onClose }) => {
     
     // 产品相关问题
     if (message.includes('家具') || message.includes('产品') || message.includes('价格')) {
-      return 'AMBELIE提供精选的东方家具、古董家具、灯具和时尚服装。我们的产品都经过精心挑选，具有独特的设计和优质的工艺。您可以浏览我们的产品页面查看详细信息和价格。需要我为您推荐特定类型的产品吗？';
+      return 'AMBEILE提供精选的东方家具、古董家具、灯具和时尚服装。我们的产品都经过精心挑选，具有独特的设计和优质的工艺。您可以浏览我们的产品页面查看详细信息和价格。需要我为您推荐特定类型的产品吗？';
     }
     
     // 购买流程
@@ -62,7 +62,7 @@ const AIChatBot: React.FC<AIChatBotProps> = ({ isOpen, onClose }) => {
     
     // 展览相关
     if (message.includes('展览') || message.includes('活动') || message.includes('展厅')) {
-      return 'AMBELIE在上海和杭州都设有展厅，定期举办精彩的展览活动。您可以：\n• 预约参观我们的实体展厅\n• 了解最新的展览信息\n• 参加产品发布会和文化活动\n• 享受专业的设计咨询服务\n需要我为您提供展厅地址和预约信息吗？';
+      return 'AMBEILE在上海和杭州都设有展厅，定期举办精彩的展览活动。您可以：\n• 预约参观我们的实体展厅\n• 了解最新的展览信息\n• 参加产品发布会和文化活动\n• 享受专业的设计咨询服务\n需要我为您提供展厅地址和预约信息吗？';
     }
     
     // 尺寸定制
@@ -72,20 +72,20 @@ const AIChatBot: React.FC<AIChatBotProps> = ({ isOpen, onClose }) => {
     
     // 会员相关
     if (message.includes('会员') || message.includes('积分') || message.includes('优惠')) {
-      return '成为AMBELIE会员享受更多权益：\n• 新会员注册即享9折优惠\n• 购物积分可抵扣现金\n• 会员专享活动和新品预览\n• 生日月特别优惠\n• 免费设计咨询服务\n您可以在网站右上角注册成为会员，或者我可以帮您转接客服协助注册。';
+      return '成为AMBEILE会员享受更多权益：\n• 新会员注册即享9折优惠\n• 购物积分可抵扣现金\n• 会员专享活动和新品预览\n• 生日月特别优惠\n• 免费设计咨询服务\n您可以在网站右上角注册成为会员，或者我可以帮您转接客服协助注册。';
     }
     
     // 联系方式
     if (message.includes('联系') || message.includes('电话') || message.includes('地址')) {
-      return '您可以通过以下方式联系我们：\n• 客服热线：400-XXX-XXXX（工作日9:00-18:00）\n• 邮箱：Info@ambeile.com\n• 微信客服：AMBELIE官方客服\n• 上海展厅：上海市XXX区XXX路XXX号\n• 杭州展厅：杭州市XXX区XXX路XXX号\n如需紧急帮助，我可以立即为您转接人工客服。';
+      return '您可以通过以下方式联系我们：\n• 客服热线：400-XXX-XXXX（工作日9:00-18:00）\n• 邮箱：Info@ambeile.com\n• 微信客服：AMBEILE官方客服\n• 上海展厅：上海市XXX区XXX路XXX号\n• 杭州展厅：杭州市XXX区XXX路XXX号\n如需紧急帮助，我可以立即为您转接人工客服。';
     }
     
     // 默认回复
     const defaultResponses = [
       '感谢您的咨询！我正在为您查找相关信息，请稍等片刻...',
       '这是一个很好的问题！让我为您详细解答。如果您需要更专业的建议，我可以为您转接人工客服。',
-      '我理解您的需求。AMBELIE致力于为每位客户提供最优质的服务和产品。您还有其他问题吗？',
-      '非常感谢您选择AMBELIE！如果我的回答没有完全解决您的问题，请告诉我更多详细信息，或者我可以为您转接专业顾问。'
+      '我理解您的需求。AMBEILE致力于为每位客户提供最优质的服务和产品。您还有其他问题吗？',
+      '非常感谢您选择AMBEILE！如果我的回答没有完全解决您的问题，请告诉我更多详细信息，或者我可以为您转接专业顾问。'
     ];
     
     return defaultResponses[Math.floor(Math.random() * defaultResponses.length)];
@@ -146,7 +146,7 @@ const AIChatBot: React.FC<AIChatBotProps> = ({ isOpen, onClose }) => {
         <div className={styles.chatHeader}>
           <div className={styles.botInfo}>
             <div className={styles.botDetails}>
-              <h3>AMBELIE AI Assistant</h3>
+              <h3>AMBEILE AI Assistant</h3>
               <span className={styles.onlineStatus}>Online</span>
             </div>
           </div>

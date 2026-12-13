@@ -125,7 +125,7 @@ function ShanghaiShowroomContent() {
       id: 'entrance',
       title: 'ENTRANCE',
       subtitle: 'The First Glimpse',
-      description: 'The entrance hall sets the tone for the Ambelie experience, where carefully selected art and furniture pieces provide a harmonious welcome to our world of curated beauty.',
+      description: 'The entrance hall sets the tone for the Ambeile experience, where carefully selected art and furniture pieces provide a harmonious welcome to our world of curated beauty.',
       images: [
         '/assets/shanghai/entrance-1.jpg',
         '/assets/shanghai/entrance-2.jpg'
@@ -234,7 +234,7 @@ function ShanghaiShowroomContent() {
         <div className={styles.heroImageContainer}>
           <Image
             src={heroImageUrl}
-            alt="AMBELIE Shanghai Showroom"
+            alt="AMBEILE Shanghai Showroom"
             width={1200}
             height={800}
             style={{ objectFit: 'cover' }}
@@ -243,7 +243,7 @@ function ShanghaiShowroomContent() {
           />
           <div className={styles.heroOverlay}>
             <div className={styles.heroContent}>
-              <h1 className={styles.heroTitle}>AMBELIE SHANGHAI</h1>
+              <h1 className={styles.heroTitle}>AMBEILE SHANGHAI</h1>
               <div className={styles.heroInfo}>
                 <p className={styles.address}>{heroAddress}</p>
                 <p className={styles.hours}>{heroHours}</p>
@@ -262,13 +262,13 @@ function ShanghaiShowroomContent() {
             ) : (
               <>
                 <p>
-                  "Beauty is what remains after time has washed away." Traveling through Europe, Asia, the Middle East, and North America, moving through more than 500 buying and antique stores, AMBELIE brings beauty across time, place, society, and Lifestyle back to Shanghai & Hangzhou.
+                  "Beauty is what remains after time has washed away." Traveling through Europe, Asia, the Middle East, and North America, moving through more than 500 buying and antique stores, AMBEILE brings beauty across time, place, society, and Lifestyle back to Shanghai & Hangzhou.
                 </p>
                 <p>
                   Under the plain white dome supported by Collins columns, the same classic and timeless mid-century furniture from different cultures build a living place with an implicit aesthetic. Order - the relics of various civilizations, born from the works of other masters, are so harmonious...
                 </p>
                 <p>
-                  AMBELIE is a collection of fashion, interior design, mid-century furniture, art, and lifestyle, where we believe that the beauty of art becomes more evident In its use and more solid with age, bringing it into the present and giving it a new lease of life, shaping our "self" In the...
+                  AMBEILE is a collection of fashion, interior design, mid-century furniture, art, and lifestyle, where we believe that the beauty of art becomes more evident In its use and more solid with age, bringing it into the present and giving it a new lease of life, shaping our "self" In the...
                 </p>
               </>
             )}
